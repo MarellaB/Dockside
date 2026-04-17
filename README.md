@@ -1,7 +1,4 @@
-# Tech Stack — Driver Communications & Ship Advisor App
-
-**Status:** Decided  
-**Purpose:** Source of truth for tooling and infrastructure decisions.
+# Dockside - Communication for Drivers
 
 ---
 
